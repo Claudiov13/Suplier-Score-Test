@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Supplier Score ESG",
+  "description": "An application for ESG assessment of suppliers, including authentication, database, company dashboard, free report, paid reports, monthly plan, and integrated payment system.",
+  "requestFramePermissions": []
+}
